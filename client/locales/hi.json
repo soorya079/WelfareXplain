@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "brand": "WelfareXplain",
+    "home": "होम",
+    "schemes": "सभी योजनाएं",
+    "verify": "लिंक सत्यापित करें",
+    "about": "हमारे बारे में",
+    "chat": "सहायक"
+  },
+  "home": {
+    "hero_title": "सरकारी कल्याणकारी योजनाएं, सरल भाषा में",
+    "hero_subtitle": "पात्र सरकारी योजनाएं खोजें, आवश्यकताएं समझें और सुरक्षित रूप से आवेदन करें।",
+    "check_eligibility": "पात्रता जांचें",
+    "learn_more": "और जानें"
+  },
+  "eligibility": {
+    "title": "अपनी पात्रता जांचें",
+    "form_occupation": "व्यवसाय",
+    "form_age": "आयु",
+    "form_income": "वार्षिक आय (₹)",
+    "form_state": "राज्य",
+    "form_category": "श्रेणी",
+    "submit": "पात्रता जांचें",
+    "result_eligible": "पात्रता परिणाम",
+    "result_eligible_msg": "आप पात्र हैं!",
+    "result_not_eligible": "आपकी प्रोफ़ाइल से मेल खाने वाली कोई योजना नहीं मिली।",
+    "trace_title": "AI पात्रता विवरण",
+    "benefits_title": "लाभ",
+    "steps_title": "आवेदन प्रक्रिया",
+    "apply_now": "अभी आवेदन करें",
+    "reason_prefix": "कारण: ",
+    "pass": "सफल",
+    "fail": "विफल"
+  },
+  "form": {
+    "gender": "लिंग",
+    "gender_male": "पुरुष",
+    "gender_female": "महिला",
+    "gender_other": "अन्य",
+    "occupation_farmer": "किसान",
+    "occupation_elderly": "बुजुर्ग",
+    "occupation_worker": "श्रमिक",
+    "occupation_student": "छात्र"
+  },
+  "verify": {
+    "title": "योजना लिंक सत्यापित करें",
+    "subtitle": "यह जांचने के लिए URL पेस्ट करें कि क्या यह एक प्रामाणिक सरकारी वेबसाइट है।",
+    "placeholder": "https://...",
+    "btn_verify": "सत्यापित करें",
+    "result_safe": "सत्यापित सुरक्षित",
+    "result_unsafe": "सावधानी आवश्यक",
+    "error": "लिंक सत्यापित करने में त्रुटि।"
+  },
+  "chat": {
+    "title": "कल्याण सहायक",
+    "greeting": "नमस्ते! मैं आपका कल्याण सहायक हूं। मुझसे योजनाओं या पात्रता के बारे में पूछें।",
+    "error_connection": "क्षमा करें, सर्वर से कनेक्ट करने में समस्या हो रही है।",
+    "placeholder": "अपना संदेश टाइप करें..."
+  },
+  "redirect": {
+    "security_check": "सुरक्षा जाँच",
+    "verifying": "सरकारी स्रोत की पुष्टि की जा रही है...",
+    "checking_encryption": "डोमेन प्रमाणिकता और HTTPS एन्क्रिप्शन की जाँच की जा रही है।",
+    "verified_link": "सत्यापित आधिकारिक लिंक",
+    "redirect_msg": "आपको एक आधिकारिक सरकारी पोर्टल पर पुनर्निर्देशित किया जा रहा है:",
+    "disclaimer_title": "अस्वीकरण",
+    "disclaimer_1": "WelfareXplain बाहरी साइट पर कोई डेटा एकत्र नहीं करता है।",
+    "disclaimer_2": "अपना OTP या पासवर्ड किसी के साथ साझा न करें।",
+    "proceed_btn": "आगे बढ़ें",
+    "caution_title": "सावधान: असत्यापित लिंक",
+    "caution_msg": "यह लिंक आधिकारिक सरकारी वेबसाइट (.gov.in / .nic.in) प्रतीत नहीं होता है। सावधानी से आगे बढ़ें।",
+    "go_back": "वापस जाएं",
+    "proceed_unsafe": "फिर भी आगे बढ़ें"
+  },
+  "scheme": {
+    "benefits": "लाभ",
+    "apply": "अभी आवेदन करें",
+    "verify_source": "स्रोत सत्यापित करें",
+    "steps_title": "निर्देशित आवेदन सहायक"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया।",
+    "warning_fake": "चेतावनी: अनौपचारिक वेबसाइट"
+  }
+}

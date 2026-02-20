@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "brand": "WelfareXplain",
+    "home": "Home",
+    "schemes": "All Schemes",
+    "verify": "Verify Link",
+    "about": "About",
+    "chat": "Assistant"
+  },
+  "home": {
+    "hero_title": "Welfare Schemes Explained Simply",
+    "hero_subtitle": "Find eligible government schemes, understand requirements, and apply safely.",
+    "check_eligibility": "Check Eligibility",
+    "learn_more": "Learn More"
+  },
+  "eligibility": {
+    "title": "Check Your Eligibility",
+    "form_occupation": "Occupation",
+    "form_age": "Age",
+    "form_income": "Annual Income (₹)",
+    "form_state": "State",
+    "form_category": "Category",
+    "submit": "Check Eligibility",
+    "result_eligible": "Eligibility Results",
+    "result_eligible_msg": "You are Eligible!",
+    "result_not_eligible": "No schemes found matching your profile.",
+    "trace_title": "AI Eligibility Trace",
+    "benefits_title": "Benefits",
+    "steps_title": "Application Steps",
+    "apply_now": "Apply Now",
+    "reason_prefix": "Reason: ",
+    "pass": "PASS",
+    "fail": "FAIL"
+  },
+  "form": {
+    "gender": "Gender",
+    "gender_male": "Male",
+    "gender_female": "Female",
+    "gender_other": "Other",
+    "occupation_farmer": "Farmer",
+    "occupation_elderly": "Elderly",
+    "occupation_worker": "Worker",
+    "occupation_student": "Student"
+  },
+  "verify": {
+    "title": "Verify Scheme Link",
+    "subtitle": "Paste a URL to check if it's an authentic government website.",
+    "placeholder": "https://...",
+    "btn_verify": "Verify",
+    "result_safe": "Verified Safe",
+    "result_unsafe": "Caution Advised",
+    "error": "Error verifying link."
+  },
+  "chat": {
+    "title": "Welfare Assistant",
+    "greeting": "Hello! I am your Welfare Assistant. Ask me about schemes or eligibility.",
+    "error_connection": "Sorry, I'm having trouble connecting to the server.",
+    "placeholder": "Type your message..."
+  },
+  "redirect": {
+    "security_check": "Security Check",
+    "verifying": "Verifying Government Source...",
+    "checking_encryption": "Checking domain authenticity and HTTPS encryption.",
+    "verified_link": "Verified Official Link",
+    "redirect_msg": "You are being redirected to an official government portal:",
+    "disclaimer_title": "Disclaimer",
+    "disclaimer_1": "WelfareXplain does not collect any data on the external site.",
+    "disclaimer_2": "Never share your OTP or password with anyone.",
+    "proceed_btn": "Proceed",
+    "caution_title": "Caution: Unverified Link",
+    "caution_msg": "This link does not appear to be an official government website (.gov.in / .nic.in). Proceed with caution.",
+    "go_back": "Go Back",
+    "proceed_unsafe": "Proceed Anyway"
+  },
+  "scheme": {
+    "benefits": "Benefits",
+    "apply": "Apply Now",
+    "verify_source": "Verify Source",
+    "steps_title": "Guided Application Assistant"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "warning_fake": "Warning: Unofficial Website"
+  }
+}
